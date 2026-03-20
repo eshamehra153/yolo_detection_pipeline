@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.pt
+data/01_frames/
+data/02_trimmed/
+data/03_detections/
+data/04_diffs/
+data/05_union_vis/
+data/06_annotated/
+outputs/
+logs/

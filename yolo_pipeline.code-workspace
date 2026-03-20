@@ -1,0 +1,84 @@
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+    "editor.formatOnSave": true,
+    "files.exclude": {
+      "**/__pycache__": true,
+      "**/*.pyc": true
+    },
+    "python.terminal.activateEnvironment": true
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "Step 0 — Install",
+        "type": "python",
+        "request": "launch",
+        "program": "${workspaceFolder}/src/step0_install.py",
+        "console": "integratedTerminal"
+      },
+      {
+        "name": "Step 1 — Load Video",
+        "type": "python",
+        "request": "launch",
+        "program": "${workspaceFolder}/src/step1_load_video.py",
+        "console": "integratedTerminal"
+      },
+      {
+        "name": "Step 2 — Crop Credits",
+        "type": "python",
+        "request": "launch",
+        "program": "${workspaceFolder}/src/step2_crop_credits.py",
+        "console": "integratedTerminal"
+      },
+      {
+        "name": "Step 3 — YOLO Detect",
+        "type": "python",
+        "request": "launch",
+        "program": "${workspaceFolder}/src/step3_yolo_detect.py",
+        "console": "integratedTerminal"
+      },
+      {
+        "name": "Step 4 — Count Objects",
+        "type": "python",
+        "request": "launch",
+        "program": "${workspaceFolder}/src/step4_count_objects.py",
+        "console": "integratedTerminal"
+      },
+      {
+        "name": "Step 5 — Frame Subtraction",
+        "type": "python",
+        "request": "launch",
+        "program": "${workspaceFolder}/src/step5_frame_subtraction.py",
+        "console": "integratedTerminal"
+      },
+      {
+        "name": "Step 6 — Union Analysis",
+        "type": "python",
+        "request": "launch",
+        "program": "${workspaceFolder}/src/step6_static_dynamic_union.py",
+        "console": "integratedTerminal"
+      },
+      {
+        "name": "Step 7 — Final Classification",
+        "type": "python",
+        "request": "launch",
+        "program": "${workspaceFolder}/src/step7_overlap_threshold.py",
+        "console": "integratedTerminal"
+      },
+      {
+        "name": "Run Full Pipeline",
+        "type": "python",
+        "request": "launch",
+        "program": "${workspaceFolder}/run_pipeline.py",
+        "console": "integratedTerminal"
+      }
+    ]
+  }
+}
